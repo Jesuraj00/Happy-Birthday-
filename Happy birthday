@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Birthday, [Recipient's Name]! 🎉</h1>
+        <p>Wishing you a day filled with joy, laughter, and all your favorite things.</p>
+        <p>May this year bring you endless happiness and success AmmA.</p>
+        <div id="confetti-container"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
